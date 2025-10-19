@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chúc cậu 20/10 vv nhé 💖</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(180deg, #ffe4ec, #ffcce0);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Comic Sans MS", cursive;
+  }
+
+  h1 {
+    position: absolute;
+    color: #ff4081;
+    text-shadow: 0 0 10px #fff;
+    font-size: 2em;
+    text-align: center;
+    z-index: 10;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+
+  .heart {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #ff4081;
+    transform: rotate(45deg);
+    animation: float 5s linear infinite;
+    opacity: 0.8;
+  }
+
+  .heart::before, .heart::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #ff4081;
+    border-radius: 50%;
+  }
+
+  .heart::before { top: -7.5px; left: 0; }
+  .heart::after { left: -7.5px; top: 0; }
+
+  @keyframes float {
+    0% { transform: translateY(100vh) rotate(45deg); opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+  <h1>💖 chúc cậu 20/10 vv nhé 💖</h1>
+  <script>
+    const numHearts = 40;
+    for (let i = 0; i < numHearts; i++) {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 4) + 's';
+      heart.style.width = heart.style.height = (10 + Math.random() * 15) + 'px';
+      heart.style.backgroundColor = `hsl(${330 + Math.random() * 20}, 80%, 70%)`;
+      document.body.appendChild(heart);
+    }
+  </script>
+</body>
+</html>
